@@ -1,0 +1,1 @@
+System.register([],(function(o){return{execute:function(){o({_widgetLabel:"Card de focos de calor",dataSourceLabel:"Camada de focos de calor",titleLabel:"T\xedtulo do card",metricLabel:"M\xe9trica",countOption:"Contar registros filtrados",sumOption:"Somar um campo num\xe9rico",fieldLabel:"Campo num\xe9rico",outputDataSourceLabel:"Focos de calor filtrados"})}}}));
