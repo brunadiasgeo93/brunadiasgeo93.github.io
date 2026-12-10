@@ -1,0 +1,20 @@
+{
+  "name": "card-focos-calor",
+  "label": "Card Indicador - Focos de Calor",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "author": "LabDeZ / SIGDeZ",
+  "description": "Cartão KPI multi-modo para focos de calor, UFs, área queimada, ranking UF e ano crítico.",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "properties": {
+    "canCreateMapView": false,
+    "supportInlineEditing": false
+  },
+  "translatedLocales": [
+    "pt-br",
+    "en"
+  ]
+}
