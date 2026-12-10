@@ -1,0 +1,20 @@
+{
+  "name": "card-focos-calor",
+  "label": "Heat focus card",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.17.0",
+  "author": "Custom widget",
+  "description": "Exibe a contagem de ocorrências de um campo ou a soma de um campo numérico, respeitando filtros, e disponibiliza os registros filtrados.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "translatedLocales": [
+    "en",
+    "pt-br"
+  ],
+  "defaultSize": {
+    "width": 280,
+    "height": 150
+  },
+  "properties": {}
+}
